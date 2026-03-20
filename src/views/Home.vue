@@ -6,6 +6,7 @@ import TestimonyItem from "../components/TestimonyItem.vue";
 
 import { computed, onMounted, ref } from "vue";
 import EmojiEffect from "../components/EmojiEffect.vue";
+import TennisCard from "../components/TennisCard.vue";
 
 const showEmojis = ref(false);
 const scrollProgress = ref(0);
@@ -212,8 +213,8 @@ onMounted(() => {
             exploring new investment approaches.
           </p>
           <p>
-            These interests fuel my curiosity, keep me informed, and
-            contribute to my personal growth and well-being.
+            These interests fuel my curiosity, keep me informed, and contribute
+            to my personal growth and well-being.
           </p>
         </div>
       </div>
@@ -313,6 +314,19 @@ onMounted(() => {
           />
         </div>
         <span class="text-neutral-500 text-xs">and more to come...</span>
+      </div>
+    </section>
+    <section id="hobbies" class="fade-in-section">
+      <div class="flex flex-col gap-y-3">
+        <div class="flex flex-row justify-between items-center">
+          <h2 class="text-xl font-bold">Hobbies</h2>
+        </div>
+        <div
+          class="prose max-w-full text-pretty font-sans text-sm text-neutral-500 dark:prose-invert"
+        >
+          <p>I have been playing tennis since I am 7 years old.</p>
+        </div>
+        <TennisCard />
       </div>
     </section>
     <section id="projects" class="fade-in-section">
