@@ -337,6 +337,29 @@ onMounted(() => {
                     class="grid grid-cols-1 gap-3 sm:grid-cols-2 max-w-[800px] mx-auto"
                 >
                     <ProjectCard
+                        title="SeutaBox"
+                        period="April 2026"
+                        description="I developed a website for the French streamer Seutaxxhope. The site features an interactive overlay as well as a mini-game system designed to boost viewer engagement. When they support the channel, users can unlock and collect pandas, creating a fun and immersive community experience."
+                        imageSrc="/assets/seutabox.jpg"
+                        imageAlt="SeutaBox"
+                        projectHref="https://seutabox.com"
+                        :technologies="[
+                            'NextJS',
+                            'PostgreSQL',
+                            'Express',
+                            'TailwindCSS',
+                            'Twitch API',
+                            'StreamElements API',
+                            'Socket.io',
+                        ]"
+                        :socialLinks="[
+                            {
+                                href: 'https://seutabox.com',
+                                text: 'Website',
+                            },
+                        ]"
+                    />
+                    <ProjectCard
                         title="NightPass"
                         period="August 2024 - Now"
                         description="I fully developed the website for the project and designed the mobile application. I also closely follow the project with the developers to ensure its smooth progress and alignment with the initial vision."
