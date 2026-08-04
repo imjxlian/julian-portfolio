@@ -218,10 +218,17 @@ onMounted(() => {
             <div class="flex flex-col gap-y-3">
                 <h2 class="text-xl font-bold">Professional experience</h2>
                 <ExperienceItem
+                    href="https://www.gsk.com/en-gb/"
+                    logoSrc="/assets/gsk-logo.png"
+                    companyName="GSK"
+                    period="2026 - Now"
+                    role="Graduate Program • Engineering"
+                />
+                <ExperienceItem
                     href="https://www.cgi.com/en"
                     logoSrc="/assets/cgi-logo.png"
                     companyName="CGI Aquitaine - AVL"
-                    period="2025 - Now"
+                    period="2025 - 2026"
                     role="Software engineer • IT Developer"
                 />
                 <ExperienceItem
