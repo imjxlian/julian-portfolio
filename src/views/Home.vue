@@ -367,30 +367,71 @@ onMounted(() => {
                         ]"
                     />
                     <ProjectCard
+                        title="NightPass Web App"
+                        period="September 2025 - Now"
+                        description="I developed the web version of NightPass, available at app.nightpass.fr. Users can browse parties, clubs and rooftops by city, explore venues on an interactive map and book tickets or tables directly from their browser, with SEO-friendly pages for every city, venue and event."
+                        imageSrc="/assets/nightpass-webapp.jpg"
+                        imageAlt="NightPass Web App"
+                        projectHref="https://app.nightpass.fr"
+                        :technologies="[
+                            'NextJS',
+                            'React',
+                            'Typescript',
+                            'GraphQL',
+                            'Apollo',
+                            'TailwindCSS',
+                            'Stripe',
+                            'MapLibre',
+                            'Firebase',
+                        ]"
+                        :socialLinks="[
+                            {
+                                href: 'https://app.nightpass.fr',
+                                text: 'Web App',
+                            },
+                        ]"
+                        :badge-text="'NEW'"
+                    />
+                    <ProjectCard
                         title="NightPass"
                         period="August 2024 - Now"
-                        description="I fully developed the website for the project and designed the mobile application. I also closely follow the project with the developers to ensure its smooth progress and alignment with the initial vision."
+                        description="Nightlife app to discover parties, clubs and rooftops around you and book tickets or tables in a few taps. I designed the mobile application and closely follow the project with the developers to ensure its smooth progress and alignment with the initial vision."
                         imageSrc="/assets/nightpass.jpg"
                         imageAlt="NightPass"
                         projectHref="https://download.nightpass.fr"
                         :technologies="[
                             'React Native',
-                            'AdonisJS',
-                            'PostgreSQL',
-                            'TailwindCSS',
-                            'Expo',
                             'Typescript',
-                            'Elementor',
-                            'WordPress',
+                            'NestJS',
+                            'GraphQL',
+                            'PostgreSQL',
+                            'Stripe',
+                            'Firebase',
                         ]"
                         :socialLinks="[
                             {
                                 href: 'https://download.nightpass.fr',
                                 text: 'App',
                             },
+                        ]"
+                    />
+                    <ProjectCard
+                        title="NightPass Website"
+                        period="August 2024 - Now"
+                        description="Showcase website of NightPass, which I fully designed and built. It presents the app to party-goers and partner venues, hosts the blog and the shop, and drives downloads to the App Store and Google Play."
+                        imageSrc="/assets/nightpass-website.jpg"
+                        imageAlt="NightPass Website"
+                        projectHref="https://nightpass.fr"
+                        :technologies="[
+                            'WordPress',
+                            'Elementor',
+                            'HTML5',
+                            'CSS3',
+                            'SEO',
+                        ]"
+                        :socialLinks="[
                             { href: 'https://nightpass.fr', text: 'Website' },
                         ]"
-                        :badge-text="'NEW'"
                     />
                     <ProjectCard
                         title="Python Report Generator"
