@@ -4,9 +4,33 @@ import "./index.css";
 import router from './router';
 
 import { OhVueIcon, addIcons } from "oh-vue-icons";
-import { CoLinkedinIn , BiGithub, GiSkullCrack } from "oh-vue-icons/icons";
+import {
+  CoLinkedinIn,
+  BiGithub,
+  GiSkullCrack,
+  BiArrowUpRight,
+  BiApple,
+  BiTicketPerforated,
+  BiBadge3D,
+  BiPercent,
+  BiQrCodeScan,
+  BiPeople,
+  BiCashStack,
+} from "oh-vue-icons/icons";
 
-addIcons(CoLinkedinIn , BiGithub, GiSkullCrack);
+addIcons(
+  CoLinkedinIn,
+  BiGithub,
+  GiSkullCrack,
+  BiArrowUpRight,
+  BiApple,
+  BiTicketPerforated,
+  BiBadge3D,
+  BiPercent,
+  BiQrCodeScan,
+  BiPeople,
+  BiCashStack,
+);
 
 const app = createApp(App);
 app.component("v-icon", OhVueIcon);
